@@ -41,4 +41,4 @@ $ git push origin personName/feat-eslint_husky_setup
 This will create a copy of your local branch in the upstream(origin) github repo.
 
 Now your changes are ready to become a PR.
-Create a PR now! 🎊 
+Create a PR from your upstream branch now! 🎊

@@ -24,6 +24,7 @@ Once master has all the latest changes
 ```
 $ git log
 ```
+
 checkout to a new branch, where you will work on the issue / feature ( ex: setting up eslint, husky in this case).
 ```
 $ git checkout -b personName/feat-eslint_husky_setup

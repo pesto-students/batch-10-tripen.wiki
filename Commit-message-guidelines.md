@@ -14,14 +14,14 @@ Fix #<issue>
 
 The first line of the commit message (the summary) constitutes the one-sentence description of the change. It must be 50 characters in length or shorter, and should start with a <Tag> that is one of the following:
 ```
-Breaking - for a backwards-incompatible changes.
-Build - changes to build process only.
-Test - adding tests
-Refac - for refactoring (anything that isn’t user-facing).
-Docs - changes to documentation only.
-Fix - for a bug fix.
-Feat - implemented a new feature.
-Update - for a dependency upgrade.
+breaking - for a backwards-incompatible changes.
+build - changes to build process only.
+test - adding tests
+refac - for refactoring (anything that isn’t user-facing).
+docs - changes to documentation only.
+fix - for a bug fix.
+feat - implemented a new feature.
+update - for a dependency upgrade.
 Here are some good commit message summary examples:
 ```
 

@@ -1,4 +1,4 @@
-Pretty similar to the Commit guidelines, when naming a branch, the right method should be:
+Pretty similar to [the Commit guidelines](https://github.com/pesto-students/batch-10-tripen/wiki/Commit-message-guidelines), when naming a branch, the right method should be:
 - {personName} / {typeOfTask}-{detail}
                OR
 - {personName} / {typeOfTask}-#{issue Number}

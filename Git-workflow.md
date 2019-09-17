@@ -10,6 +10,11 @@ $ git branch
   master
 ```
 
+In case you are on another branch:
+```
+$ git checkout master
+```
+
 From there run
 ```
 $ git pull origin master

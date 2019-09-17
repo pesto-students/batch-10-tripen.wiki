@@ -1,0 +1,1 @@
+If you want to start contributing on a new feature / issue  in the project, follow this workflow:

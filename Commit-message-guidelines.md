@@ -16,16 +16,25 @@ The first line of the commit message (the summary) constitutes the one-sentence 
 
 Breaking - for a backwards-incompatible changes.
 Build - changes to build process only.
-Chore - for refactoring, adding tests, etc. (anything that isn’t user-facing).
+Test - adding tests
+Refac - for refactoring (anything that isn’t user-facing).
 Docs - changes to documentation only.
 Fix - for a bug fix.
-New - implemented a new feature.
+Feat - implemented a new feature.
 Update - for a dependency upgrade.
 Here are some good commit message summary examples:
-
+```
 Docs: Fix broken links in `pull-requests.md`
-New: Add hint to check life-work balance
+```
+
+```
+Feat: Add hint to check life-work balance
+```
+
+```
 Build: Generate new Travis CI token
+```
+
 The second line should be left blank if there are other lines after it.
 
 All other lines, where possible, should be wrapped to about 72 characters.

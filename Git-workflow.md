@@ -30,7 +30,7 @@ checkout to a new branch, where you will work on the issue / feature ( ex: setti
 $ git checkout -b personName/feat-eslint_husky_setup
 ```
 
-Follow the [branch naming convention](https://github.com/pesto-students/batch-10-tripen/wiki/Branch-naming-convention) for naming your branch.
+Follow the [branch naming convention](https://github.com/pesto-students/batch-10-tripen/wiki/Branch-naming-convention) to name your branch.
 
 Once you have made the changes you wanted to make and feel that you are ready to push your changes upstream (to `origin master`),
 create a commit:

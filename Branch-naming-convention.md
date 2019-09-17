@@ -10,7 +10,7 @@ NOTE:
 - seperate words in detail with ```_```  
 
   **Ex**: karan/refac-user_login
-          sarthak/feat-card_component
+sarthak/feat-card_component
 
 **Examples**: 
 

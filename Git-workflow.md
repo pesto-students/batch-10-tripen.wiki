@@ -3,7 +3,7 @@ If you want to start contributing on a new feature / issue  in the project, foll
 - Choose / create the issue you want to work on.
   For example, if you want to work on [setting up eslint and husky](https://github.com/pesto-students/batch-10-tripen/issues/3)
 
-- Pull the latest changes to `master` from `upstream (origin)`
+- Pull the latest changes to `master` from `upstream (origin)`.
 In this case you should first be on the master branch
 ```
 $ git branch

@@ -13,7 +13,7 @@ Fix #<issue>
 ```
 
 The first line of the commit message (the summary) constitutes the one-sentence description of the change. It must be 50 characters in length or shorter, and should start with a <Tag> that is one of the following:
-
+```
 Breaking - for a backwards-incompatible changes.
 Build - changes to build process only.
 Test - adding tests
@@ -23,6 +23,8 @@ Fix - for a bug fix.
 Feat - implemented a new feature.
 Update - for a dependency upgrade.
 Here are some good commit message summary examples:
+```
+
 ```
 Docs: Fix broken links in `pull-requests.md`
 ```

@@ -14,4 +14,6 @@ NOTE:
 
 **Examples**: 
 
-amit/fix-#23
+`amit/fix-#23`
+`karan/refac-user_login`
+`sarthak/feat-card_component`

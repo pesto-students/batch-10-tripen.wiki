@@ -1,4 +1,4 @@
-We are following the [Webhint Commit guidelines](https://webhint.io/docs/contributor-guide/getting-started/pull-requests/#commit-messages) for this project
+We are following the [Webhint Commit guidelines](https://webhint.io/docs/contributor-guide/getting-started/pull-requests/#commit-messages) for this project.
 Commit messages should have the following structure:
 ```
 <tag>: lowercased, summary (50 chars recommended)
